@@ -1,0 +1,13 @@
+
+
+GET http://localhost:5005/
+
+###
+POST http://localhost:5005/api/auth/register
+Content-Type: application/json
+
+{
+  "name": "Soumyadip Dutta",
+  "email": "soumyadipdutta1@gmail.com",
+  "password": "Password@1234"
+}
