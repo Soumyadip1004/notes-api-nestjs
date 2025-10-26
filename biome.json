@@ -18,6 +18,7 @@
       "!.github",
       "!.bun",
       "!bun.lockb",
+      "!bun.lock",
       "!generated",
       "!coverage"
     ]
@@ -39,11 +40,8 @@
 
   "linter": {
     "enabled": true,
-    "includes": ["**", "!eslint.config.mjs"],
-
     "rules": {
       "recommended": false,
-
       "complexity": {
         "noAdjacentSpacesInRegex": "error",
         "noExtraBooleanCast": "error",
@@ -51,7 +49,6 @@
         "noUselessEscapeInRegex": "error",
         "noUselessTypeConstraint": "error"
       },
-
       "correctness": {
         "noConstAssign": "error",
         "noConstantCondition": "error",
@@ -71,16 +68,15 @@
         "useIsNan": "error",
         "useValidForDirection": "error",
         "useValidTypeof": "error",
-        "useYield": "error"
+        "useYield": "error",
+        "noUnusedImports": "error"
       },
-
       "style": {
         "noCommonJs": "off",
         "noNamespace": "off",
         "useArrayLiterals": "error",
         "useAsConstAssertion": "error"
       },
-
       "suspicious": {
         "noAsyncPromiseExecutor": "error",
         "noCatchAssign": "error",
@@ -135,14 +131,7 @@
     "parser": {
       "unsafeParameterDecoratorsEnabled": true
     },
-    "globals": ["exports"]
-  },
-
-  "html": {
-    "formatter": {
-      "indentScriptAndStyle": false,
-      "selfCloseVoidElements": "always"
-    }
+    "globals": ["exports", "process", "Buffer", "console"]
   },
 
   "overrides": [

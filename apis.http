@@ -1,0 +1,77 @@
+/*
+### Register new user
+*/
+POST http://localhost:5005/api/auth/register
+Content-Type: application/json
+
+{
+  "name": "Soumyadip Dutta",
+  "email": "soumyadipdutta2@gmail.com",
+  "password": "Password@1234"
+}
+/*
+### Login user with credentials
+*/
+###
+POST http://localhost:5005/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "soumyadipdutta2@gmail.com",
+  "password": "Password@1234"
+}
+/*
+### Get all the notes of logged in user
+*/
+###
+POST http://localhost:5005/api/notes
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImJjZDEyNWY0LWE2MjktNDI1Ni05NGMxLTcxN2RmNjMxY2ZlOCIsImVtYWlsIjoic291bXlhZGlwZHV0dGExQGdtYWlsLmNvbSIsImlhdCI6MTc2MTQ3Nzc4MCwiZXhwIjoxNzYyMDgyNTgwfQ.E9M0LO0Rr-FDLjEECS2Ucn6uDjw25iLxHEYQ91RV3tw
+
+{
+  "title": "Note 2",
+  "description": "This is note 2"
+}
+/*
+### Get all notes
+*/
+###
+GET  http://localhost:5005/api/notes
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImJjZDEyNWY0LWE2MjktNDI1Ni05NGMxLTcxN2RmNjMxY2ZlOCIsImVtYWlsIjoic291bXlhZGlwZHV0dGExQGdtYWlsLmNvbSIsImlhdCI6MTc2MTQ3Nzc4MCwiZXhwIjoxNzYyMDgyNTgwfQ.E9M0LO0Rr-FDLjEECS2Ucn6uDjw25iLxHEYQ91RV3tw
+/*
+### Get note by id
+*/
+###
+GET  http://localhost:5005/api/notes/847092f2-83f8-432f-bf10-6bfdd47e0cbd
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImJjZDEyNWY0LWE2MjktNDI1Ni05NGMxLTcxN2RmNjMxY2ZlOCIsImVtYWlsIjoic291bXlhZGlwZHV0dGExQGdtYWlsLmNvbSIsImlhdCI6MTc2MTQ3Nzc4MCwiZXhwIjoxNzYyMDgyNTgwfQ.E9M0LO0Rr-FDLjEECS2Ucn6uDjw25iLxHEYQ91RV3tw
+/*
+### Update note title by id
+*/
+###
+PATCH  http://localhost:5005/api/notes/847092f2-83f8-432f-bf10-6bfdd47e0cbd
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImJjZDEyNWY0LWE2MjktNDI1Ni05NGMxLTcxN2RmNjMxY2ZlOCIsImVtYWlsIjoic291bXlhZGlwZHV0dGExQGdtYWlsLmNvbSIsImlhdCI6MTc2MTQ3Nzc4MCwiZXhwIjoxNzYyMDgyNTgwfQ.E9M0LO0Rr-FDLjEECS2Ucn6uDjw25iLxHEYQ91RV3tw
+
+{
+  "title": "Note 1 updated again"
+}
+/*
+### Update note description by id
+*/
+###
+PATCH  http://localhost:5005/api/notes/847092f2-83f8-432f-bf10-6bfdd47e0cbd
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImJjZDEyNWY0LWE2MjktNDI1Ni05NGMxLTcxN2RmNjMxY2ZlOCIsImVtYWlsIjoic291bXlhZGlwZHV0dGExQGdtYWlsLmNvbSIsImlhdCI6MTc2MTQ3Nzc4MCwiZXhwIjoxNzYyMDgyNTgwfQ.E9M0LO0Rr-FDLjEECS2Ucn6uDjw25iLxHEYQ91RV3tw
+
+{
+  "description": "This is note 1 updated"
+}
+/*
+### Delete note by id
+*/
+###
+DELETE  http://localhost:5005/api/notes/847092f2-83f8-432f-bf10-6bfdd47e0cbd
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImJjZDEyNWY0LWE2MjktNDI1Ni05NGMxLTcxN2RmNjMxY2ZlOCIsImVtYWlsIjoic291bXlhZGlwZHV0dGExQGdtYWlsLmNvbSIsImlhdCI6MTc2MTQ3Nzc4MCwiZXhwIjoxNzYyMDgyNTgwfQ.E9M0LO0Rr-FDLjEECS2Ucn6uDjw25iLxHEYQ91RV3tw
