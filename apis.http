@@ -20,6 +20,14 @@ Content-Type: application/json
   "email": "soumyadipdutta2@gmail.com",
   "password": "Password@1234"
 }
+
+HTTP/1.1 201  - Created
+x-powered-by: Express
+content-type: application/json; charset=utf-8
+content-length: 394
+etag: W/"18a-hxMsj/f6lSZrxdym5vPvwqdUc0c"
+date: Sun, 26 Oct 2025 21:29:33 GMT
+connection: close
 /*
 ### Get all the notes of logged in user
 */
